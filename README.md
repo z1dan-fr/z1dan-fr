@@ -1,4 +1,14 @@
-## Hi there 👋
+# Hi, I'm Zidan
+
+I'm a Computer Science student at Leeds Beckett University.
+
+Currently learning Python and developing my programming skills.
+
+## Interests
+
+- Programming
+- Technology
+- Gaming
 
 <!--
 **z1dan-fr/z1dan-fr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
