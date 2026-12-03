@@ -1,26 +1,23 @@
 # Hi, I'm Zidan
 
-I'm a Computer Science student at Leeds Beckett University.
+First-year Computer Science student at Leeds Beckett University.
 
 Currently learning Python and developing my programming skills.
 
-## Interests
+## Skills
+- Python
+- Git and GitHub
+- Markdown
 
+## Projects
+- Valorant Match Statistics Tracker
+
+## Interests
 - Programming
 - Technology
 - Gaming
 
-<!--
-**z1dan-fr/z1dan-fr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Learning Resources and Acknowledgements
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Python Documentation](https://docs.python.org/3/)
+- [GitHub Documentation](https://docs.github.com/)
